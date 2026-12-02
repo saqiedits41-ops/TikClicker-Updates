@@ -1,12 +1,7 @@
 {
-  "version": 8,
-  "versionName": "3.6",
+  "version": 9,
+  "versionName": "3.7",
   "apkUrl": "https://raw.githubusercontent.com/saqiedits41-ops/TikClicker-Updates/refs/heads/main/NewProject_release.apk",
   "message": "Tik Clicker new update is available!",
   "forceUpdate": false
 }
-
-
-
-
-
