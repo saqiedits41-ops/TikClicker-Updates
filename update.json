@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "versionName": "3.12",
+  "version": 15,
+  "versionName": "3.13",
   "apkUrl": "https://raw.githubusercontent.com/saqiedits41-ops/TikClicker-Updates/refs/heads/main/NewProject_release.apk",
   "message": "Tik Clicker new update is available!",
   "forceUpdate": false
